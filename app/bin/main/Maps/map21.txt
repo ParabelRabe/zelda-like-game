@@ -1,0 +1,15 @@
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Boden:Drache2:Boden:Boden:Drache1:Boden:Boden:Drache1:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Boden:Drache2:Boden:Boden:Drache1:Boden:Boden:Drache1:Boden
+Boden:Boden:Boden:Boden:Boden:Sand:Sand:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Sand:Drache2:Sand:Sand:Drache1:Sand:Boden:Drache1:Boden
+Boden:Boden:Boden:Sand:Sand:Sand:Sand:Sand:Sand:Boden:Boden:Boden
+keydoor:UP:-1
+bombdoor:LEFT:-1
+bombdoor:RIGHT:-1
+bombdoor:DOWN:-1
+key:10:8:0
+key:10:8:0
+key:10:8:0
+key:10:8:0

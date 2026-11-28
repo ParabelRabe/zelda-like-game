@@ -1,0 +1,13 @@
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+entrance:15:5:9
+npc:7:4:nanako
+flame:4:4
+flame:10:4
+normdoor:RIGHT:9
+text:Everything's great\nat your Junes!

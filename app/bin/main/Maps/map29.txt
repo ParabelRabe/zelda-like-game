@@ -1,0 +1,13 @@
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+block:7:5:true:LEFT
+switchdoor:LEFT:0:-1
+keydoor:DOWN:-1
+slime:10:2:null
+
+

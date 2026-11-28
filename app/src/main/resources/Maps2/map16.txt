@@ -1,0 +1,16 @@
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Wasser:Wasser:Wasser:Boden:Boden:Boden:Boden:Wasser:Wasser:Wasser:Boden
+Boden:Wasser:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Wasser:Boden
+Boden:Wasser:Boden:Wasser:Wasser:Wasser:Wasser:Wasser:Wasser:Boden:Wasser:Boden
+Boden:Wasser:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Wasser:Boden
+Boden:Wasser:Wasser:Wasser:Boden:Boden:Boden:Boden:Wasser:Wasser:Wasser:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+entrance:0:5:17
+entrance:7:10:13
+entrance:8:10:13
+keydoor:DOWN:13
+keydoor:LEFT:17
+bokblin:10:2:null
+bokblin:9:4:null
+bokblin:6:4:null
+key:8:3:1

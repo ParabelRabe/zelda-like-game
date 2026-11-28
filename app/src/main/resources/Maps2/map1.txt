@@ -1,0 +1,17 @@
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Boden:Drache2:Boden:Boden:Drache1:Boden:Boden:Drache1:Boden
+Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Boden:Drache2:Boden:Boden:Drache1:Boden:Boden:Drache1:Boden
+Boden:Boden:Boden:Boden:Boden:Sand:Sand:Boden:Boden:Boden:Boden:Boden
+Boden:Drache2:Boden:Sand:Drache2:Sand:Sand:Drache1:Sand:Boden:Drache1:Boden
+Boden:Boden:Boden:Sand:Sand:Sand:Sand:Sand:Sand:Boden:Boden:Boden
+entrance:0:5:2
+entrance:7:0:4
+entrance:8:0:4
+wall:7:10
+wall:8:10
+entrance:15:5:3
+keydoor:UP:4
+normdoor:LEFT:2
+normdoor:RIGHT:3
+normdoor:DOWN:1

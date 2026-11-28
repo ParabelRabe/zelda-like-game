@@ -1,0 +1,14 @@
+KellerWand:KellerTreppe:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand
+KellerWand:KellerTreppe:KellerWand:KellerWand:KellerWand:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX
+KellerWand:KellerTreppe:KellerWand:KellerWand:KellerWand:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX
+KellerWand:KellerTreppe:KellerWand:KellerWand:KellerWand:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz
+KellerWand:KellerTreppe:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerWand:KellerTreppe:KellerWand:KellerWand
+SchwarzX:KellerTreppe:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:SchwarzX:KellerTreppe:SchwarzX:SchwarzX
+Schwarz:KellerTreppe:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:Schwarz:KellerTreppe:Schwarz:Schwarz
+entrance:3:0:17
+bat:2:6:null
+bat:6:6:null
+bat:9:6:null
+bat:13:6:null
+bogen:8:5:0
+KELLERLAYOUT

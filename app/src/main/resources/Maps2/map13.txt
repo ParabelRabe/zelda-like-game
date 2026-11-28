@@ -1,0 +1,16 @@
+Wasser:Wasser:Wasser:Wasser:Wasser:Boden:Boden:Wasser:Wasser:Wasser:Wasser:Wasser
+Wasser:Boden:Boden:Boden:Wasser:Boden:Boden:Boden:Boden:Wasser:Boden:Wasser
+Wasser:Boden:Wasser:Boden:Wasser:Boden:Wasser:Wasser:Boden:Wasser:Boden:Wasser
+Boden:Boden:Wasser:Boden:Wasser:Boden:Boden:Wasser:Boden:Wasser:Boden:Boden
+Wasser:Boden:Wasser:Boden:Wasser:Wasser:Boden:Wasser:Boden:Wasser:Boden:Wasser
+Wasser:Boden:Wasser:Boden:Boden:Boden:Boden:Wasser:Boden:Boden:Boden:Wasser
+Wasser:Wasser:Wasser:Wasser:Wasser:Boden:Boden:Wasser:Wasser:Wasser:Wasser:Wasser
+entrance:7:0:16
+entrance:8:0:16
+entrance:7:10:8
+entrance:8:10:8
+stalfos:3:3:null
+stalfos:12:3:null
+stalfos:10:6:key
+keydoor:UP:16
+normdoor:DOWN:8
